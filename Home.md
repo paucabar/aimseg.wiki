@@ -15,7 +15,8 @@ First steps of the bioimage analysis workflow are to be performed using the _For
 5. Choose the directory containing the image dataset to transform (**work folder**)
 6. Click on _Select_
 5. Wait until the macro is done (it may take a few seconds)
-# **Pixel classification (with the provided training)**
+# **Pixel classification (provided training)**
+
 
 # **Pixel classification (from scratch)**
 
