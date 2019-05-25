@@ -30,31 +30,35 @@ First steps of the bioimage analysis workflow are to be performed using the _For
 **Feature Selection**
 
 * Click on _Select Features..._
-* Suggested features (see Figure 1): select all features (**Color/Intensity**, **Edge** and **Texture**) and the following **Sigma**: σ1, σ3, σ5
+* Suggested features (see Figure 1): select all features (**Color/Intensity**, **Edge** and **Texture**) and the following **Sigma**: 0.70, 1.60, 5.00
 * Click _OK_
 
 ![Select Features](https://user-images.githubusercontent.com/39589980/58374998-bce56080-7f49-11e9-8694-766e1c5abae6.png)
+
+**Figure 1.** Features dialogue box displaying the suggested features selected.
 
 **Training**
 
 **Prediction Export**
 
-4. Save the project
 
 # **Pixel classification (from scratch)**
 1. Start [Ilastik](https://www.ilastik.org/)[4]
 2. Create a new _Pixel Classification_ project
 3. Set the workflow modules:
 
-    * **Input Data**
+**Input Data**
 
-    * **Feature Selection**
+* Click on the _Add new.._ dropdown menu
+* Click on _Add separate Image(s)..._
+* Browse the files from the _raw_data_ folder (downloaded from the [G_ratio](https://github.com/paucabar/G_ratio) GitHub repository)
 
-    * **Training**
+**Feature Selection**
 
-    * **Prediction Export**
+* Click on _Select Features..._
+* Suggested features (see Figure 1): select all features (**Color/Intensity**, **Edge** and **Texture**) and the following **Sigma**: σ1, σ3, σ5
+* Click _OK_
 
-4. Save the project
 
 # **Object classification**
 1. Start [Ilastik](https://www.ilastik.org/)[4]
