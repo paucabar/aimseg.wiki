@@ -30,14 +30,23 @@ First steps of the bioimage analysis workflow are to be performed using the _For
 **Feature Selection**
 
 * Click on _Select Features..._
-* Suggested features (see Figure 1): select all features (**Color/Intensity**, **Edge** and **Texture**) and the following **Sigma**: 0.70, 1.60, 5.00
+* Suggested features (see Figure 1): select all features (**Color/Intensity**, **Edge** and **Texture**) and the following **Sigma**: 0.70, 1.00, 1.60, 3.50, 5.00
 * Click _OK_
 
-![Select Features](https://user-images.githubusercontent.com/39589980/58374998-bce56080-7f49-11e9-8694-766e1c5abae6.png)
+![Select Features plus](https://user-images.githubusercontent.com/39589980/58385715-ec9d7280-7ff4-11e9-81c1-06a616bcffc6.png)
 
-**Figure 1.** Features dialogue box displaying the suggested features selected.
+**Figure 1.** _Features_ dialogue box displaying the suggested features selected.
 
 **Training**
+
+* Click on _Add Label_ (red rectangle in Figure 2) to have three different labels
+* In the _Group Visibility_ section (purple rectangle in Figure 2) right-click on _Labels_ to select _Import..._ in the drop-down menu
+* Load the file corresponding to the image selected in the _Current View_ drop-down menu (green rectangle in Figure 2). Browse the files from the _labels_pixel_classification_ folder (downloaded from the [G_ratio](https://github.com/paucabar/G_ratio) GitHub repository)
+* Repeat the process with the remaining images. For this purpose, first select a different image in the _Current View_ drop-down menu (green rectangle in Figure 2) and then import the corresponding labels as explained above.
+
+![Training](https://user-images.githubusercontent.com/39589980/58386009-e067e400-7ff9-11e9-93a5-b4ad170d1389.png)
+
+**Figure 2.** Parameters of the _Training_ module of the _Pixel Classification_ workflow are to be set.
 
 **Prediction Export**
 
@@ -51,12 +60,12 @@ First steps of the bioimage analysis workflow are to be performed using the _For
 
 * Click on the _Add new.._ dropdown menu
 * Click on _Add separate Image(s)..._
-* Browse the files from the _raw_data_ folder (downloaded from the [G_ratio](https://github.com/paucabar/G_ratio) GitHub repository)
+* Browse a few random files from your image dataset
 
 **Feature Selection**
 
 * Click on _Select Features..._
-* Suggested features (see Figure 1): select all features (**Color/Intensity**, **Edge** and **Texture**) and the following **Sigma**: σ1, σ3, σ5
+* Suggested features (see Figure 1): select all features (**Color/Intensity**, **Edge** and **Texture**) and the following **Sigma**: 0.70, 1.00, 1.60, 3.50, 5.00
 * Click _OK_
 
 
