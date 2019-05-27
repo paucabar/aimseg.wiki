@@ -46,10 +46,11 @@ First steps of the bioimage analysis workflow are to be performed using the _For
 
 ![Training](https://user-images.githubusercontent.com/39589980/58386009-e067e400-7ff9-11e9-93a5-b4ad170d1389.png)
 
-**Figure 2.** Parameters of the _Training_ module of the _Pixel Classification_ workflow are to be set.
+**Figure 2.** Parameters of the _Training_ module of the _Pixel Classification_ workflow are to be set. The workflow classifies the pixels in three classes (see red rectangle). When performing a pixel classification workflow from scratch be aware that the classes must be sorted as follows: i) Label 1 for myelin, ii) Label 2 for axonal membrane and iii) Label 3 for cytoplasm. When working with the provided training the therd class is to be added (see red rectangle) before importing the provided labels. In order to export/import labels right-click on _Labels_ (see purple rectangle). The import/export step is performed image to image. Different images from the _Input Data_ can be selected through the _Current View_ drop-down menu (see green rectangle).
 
 **Prediction Export**
 
+**Batch Processing**
 
 # **Pixel classification (from scratch)**
 1. Start [Ilastik](https://www.ilastik.org/)[4]
@@ -68,6 +69,11 @@ First steps of the bioimage analysis workflow are to be performed using the _For
 * Suggested features (see Figure 1): select all features (**Color/Intensity**, **Edge** and **Texture**) and the following **Sigma**: 0.70, 1.00, 1.60, 3.50, 5.00
 * Click _OK_
 
+**Training**
+
+**Prediction Export**
+
+**Batch Processing**
 
 # **Object classification**
 1. Start [Ilastik](https://www.ilastik.org/)[4]
