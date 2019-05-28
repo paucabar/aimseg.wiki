@@ -95,6 +95,12 @@ First steps of the bioimage analysis workflow are to be performed using the _For
 1. Start [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/) [1-3]
 2. Drag and drop the _G_ratio.ijm_ file into the ImageJ bar
 3. Run the macro
+4. A _Choose a Directory_ dialog window is to pop-up
+5. Choose the directory containing the raw data and its corresponding probability map and object prediction images (**work folder**)
+6. Click on _Select_
+7. A _Field of view_ dialogue box is to pop-up
+8. Select an image to analyze in the _Process_ drop-down menu
+9. Wait until the probability map is imported and processed to find the inner edges of the myelin sheaths according to the myelin segmentation (it may take a few seconds)
 
 # **Results table**
 1. Start [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/) [1-3]
