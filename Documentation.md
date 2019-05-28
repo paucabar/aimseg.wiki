@@ -44,13 +44,25 @@ First steps of the bioimage analysis workflow are to be performed using the _For
 * Load the file corresponding to the image selected in the _Current View_ drop-down menu (green rectangle in Figure 2). Browse the files from the _labels_pixel_classification_ folder (downloaded from the [G_ratio](https://github.com/paucabar/G_ratio) GitHub repository)
 * Repeat the process with the remaining images. For this purpose, first select a different image in the _Current View_ drop-down menu (green rectangle in Figure 2) and then import the corresponding labels as explained above.
 
-![Training](https://user-images.githubusercontent.com/39589980/58386009-e067e400-7ff9-11e9-93a5-b4ad170d1389.png)
+![Training 2](https://user-images.githubusercontent.com/39589980/58495350-90169080-8177-11e9-8d5d-02792d98fc9c.png)
 
 **Figure 2.** Parameters of the _Training_ module of the _Pixel Classification_ workflow are to be set. The workflow classifies the pixels in three classes (see red rectangle). When performing a pixel classification workflow from scratch be aware that the classes must be sorted as follows: i) Label 1 for myelin, ii) Label 2 for axonal membrane and iii) Label 3 for cytoplasm. When working with the provided training the therd class is to be added (see red rectangle) before importing the provided labels. In order to export/import labels right-click on _Labels_ (see purple rectangle). The import/export step is performed image to image. Different images from the _Input Data_ can be selected through the _Current View_ drop-down menu (see green rectangle).
 
 **Prediction Export**
 
+* In the _Source_ drop-down menu select _Probabilities_
+* Click on _Choose Export Image Settings_
+* Select _hdf5_ in the _Format_ drop-down menu
+* **DO NOT** change the other settings
+* Click _OK_
+
 **Batch Processing**
+
+* Click on _Select Raw Data Files..._
+* Browse the entire image dataset
+* Click on _Open_
+* Click on _Process all files_
+* Wait until the process is done (it may take several minutes or even hours, depending on your image dataset size)
 
 # **Pixel classification (from scratch)**
 1. Start [Ilastik](https://www.ilastik.org/)[4]
