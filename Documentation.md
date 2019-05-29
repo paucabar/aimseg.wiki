@@ -130,7 +130,7 @@ First steps of the bioimage analysis workflow are to be performed using the _For
 > 3. Just care about white masks located inside the myelin sheath (axons and cytoplasmic tongues of the myelinated axons)
 > 4. Label axon masks with and without holes (e.g. mitochondria)
 > 5. Label elongated axons to distinguish them from cytoplasmic tongues
-> 
+> 6. In later steps, neighboring masks classified as axons will be merged. Therefore, if for some reason there are axons composed of several masks label them all as axons
 
 * Click on _Live Update_ to check how the classifier is performing (see Figure 4B). If necessary, try to improve the classification
 * Change the _Current View_ to check how the classifier is performing over different images and use them to complete the training
