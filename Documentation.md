@@ -6,7 +6,7 @@
 # **Format transformation**
 **PLEASE SKIP THIS STEP IF THE IMAGE FORMAT OF YOUR DATASET IS ALREADY SUITABLE TO BE USED AS ILASTIK WORKFLOW INPUT**
 
-First steps of the bioimage analysis workflow are to be performed using the _Format_transformation_ ImageJ Macro (IJM). By doing this, the files contained in the **work folder** (chosen by the user) will be converted to 8-bit and saved as TIF files in a new folder named _Ilastik_suited_datset_ and located in the same directory as the **work folder**.
+First steps of the bioimage analysis workflow are to be performed using the _Format_transformation_ ImageJ Macro. By doing this, the files contained in the **work folder** (chosen by the user) will be converted to 8-bit and saved as TIF files in a new folder named _Ilastik_suited_datset_ and located in the same directory as the **work folder**.
 
 1. Start [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/) [1-3]
 2. Drag and drop the _Format_transformation.ijm_ file into the ImageJ bar
@@ -162,6 +162,9 @@ First steps of the bioimage analysis workflow are to be performed using the _For
 * Wait until the process is done (it may take a few minutes)
 
 # **User inspection**
+
+User inspection steps of the bioimage analysis workflow are to be performed using the _G_ratio_ ImageJ Macro. By doing this, the macro will i) list the images contained in the **work folder** (chosen by the user), ii) ask the user to select one to work with, iii) try to find the different g-ratio regions to be measured and iv) allow the user inspection and correction of those regions. The output will be saved in the **work folder** as three diferent ROI sets per image: axon outlines, myelin inner outlines and myelin outer outlines.
+
 1. Start [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/) [1-3]
 2. Drag and drop the _G_ratio.ijm_ file into the ImageJ bar
 3. Run the macro
@@ -170,12 +173,15 @@ First steps of the bioimage analysis workflow are to be performed using the _For
 6. Click on _Select_
 7. A _Field of view_ dialogue box is to pop-up
 8. Select an image to analyze in the _Process_ drop-down menu
-9. Wait until the probability map is imported and processed to find the inner edges of the myelin sheaths according to the myelin segmentation (it may take a few seconds)
+9. Wait until the probability map is imported and processed to find the inner outlines of the myelin sheaths (it may take a few seconds)
 
 # **Results table**
+
+Last step of the bioimage analysis workflow is to be performed using the _Results_table_ ImageJ Macro. By doing this, the ROI sets contained in the **work folder** (chosen by the user) will be used to generate a results table which will be saved in the **work folder** as a CSV file.
+
 1. Start [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/) [1-3]
 2. Drag and drop the _Results_table.ijm_ file into the ImageJ bar
-3. Run the macro
+3. Run the macro (it may take several minutes)
 
 # **References**
 1. Schneider CA, Rasband WS, Eliceiri KW (2012). [NIH Image to ImageJ: 25 years of image analysis](https://www.nature.com/articles/nmeth.2089). Nat Methods. 9(7): 671-675.
