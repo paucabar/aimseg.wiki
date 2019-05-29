@@ -122,9 +122,18 @@ First steps of the bioimage analysis workflow are to be performed using the _For
 **Object Classification**
 
 * Click on _Add Label_ to have three different labels
-* Train the classifier labeling (use the **brush**) only white masks located inside the myelin sheath. **NOTE THAT THE LABELS MUST BE SORTED AS FOLLOWS: i) Label 1 for large axons, ii) Label 2 for samall axons and iii) Label 3 for cytoplasmic tongues** (see Figure 4A)
+* Train the classifier labeling the white masks obtained through the _Threshold and Size Filter_ module. Use the **brush** to assign labels to different masks or the eraser to eliminate them
+* **NOTE THAT THE LABELS MUST BE SORTED AS FOLLOWS:** i) Label 1 for large axons, ii) Label 2 for samall axons and iii) Label 3 for cytoplasmic tongues (see Figure 4A)
+>  **Some tips to keep in mind while training the classifier:**
+> 1. Ignore incomplete axons (touching the image edges)
+> 2. Ignore axons that you would not use to measure the g-ratio (e.g. bad quality axons)
+> 3. Just care about white masks located inside the myelin sheath (axons and cytoplasmic tongues of the myelinated axons)
+> 4. Label axon masks with and without holes (e.g. mitochondria)
+> 5. Label elongated axons to distinguish them from cytoplasmic tongues
+> 
+
 * Click on _Live Update_ to check how the classifier is performing (see Figure 4B). If necessary, try to improve the classification
-* Change the _Current View_ to check how the classifier is performing over different images. Use different images to complete the training
+* Change the _Current View_ to check how the classifier is performing over different images and use them to complete the training
 
 **A**
 ![Snag_27007fbd](https://user-images.githubusercontent.com/39589980/58544191-17f4ad00-8201-11e9-9e09-7cb9f5611584.png)
