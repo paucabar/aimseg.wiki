@@ -133,6 +133,25 @@ First steps of the bioimage analysis workflow are to be performed using the _For
 
 **Figure 4.** Object classification training
 
+**Object Information Export**
+
+* Select _Object Predictions_ in the _Source_ dropdown menu
+* Click on _Choose Export Image Settings..._
+* Select _tiff_ in the _Format_ drop-down menu
+* **DO NOT** change the other settings
+* Click _OK_
+
+**Batch Processing**
+
+* Click on _Select Raw Data Files..._
+* Browse the entire image dataset
+* Click on _Open_
+* Select the _Prediction Maps_ tab
+* Add the Pixel Prediction Map corresponding to each Raw Data
+* Check that the order of the Raw Data files is the same as that of the Pixel Prediction Map
+* Click on _Process all files_
+* Wait until the process is done (it may take a few minutes)
+
 # **User inspection**
 1. Start [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/) [1-3]
 2. Drag and drop the _G_ratio.ijm_ file into the ImageJ bar
