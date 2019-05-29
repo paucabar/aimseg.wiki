@@ -23,7 +23,7 @@ First steps of the bioimage analysis workflow are to be performed using the _For
 
 **Input Data**
 
-* Click on the _Add new.._ dropdown menu
+* Click on the _Add new.._ dropdown menu located in the _Raw Data_ tab
 * Click on _Add separate Image(s)..._
 * Browse the files from the _raw_data_ folder (downloaded from the [G_ratio](https://github.com/paucabar/G_ratio) GitHub repository)
 
@@ -46,7 +46,7 @@ First steps of the bioimage analysis workflow are to be performed using the _For
 
 ![Training 2](https://user-images.githubusercontent.com/39589980/58495350-90169080-8177-11e9-8d5d-02792d98fc9c.png)
 
-**Figure 2.** Parameters of the _Training_ module of the _Pixel Classification_ workflow are to be set. The workflow classifies the pixels in three classes (see red rectangle). When performing a pixel classification workflow from scratch be aware that the classes must be sorted as follows: i) Label 1 for myelin, ii) Label 2 for axonal membrane and iii) Label 3 for cytoplasm. When working with the provided training the therd class is to be added (see red rectangle) before importing the provided labels. In order to export/import labels right-click on _Labels_ (see purple rectangle). The import/export step is performed image to image. Different images from the _Input Data_ can be selected through the _Current View_ drop-down menu (see green rectangle).
+**Figure 2.** Parameters of the _Training_ module of the _Pixel Classification_ workflow are to be set. The workflow classifies the pixels in three classes (see red rectangle). When performing a pixel classification workflow from scratch be aware that the classes must be sorted as follows: i) Label 1 for myelin, ii) Label 2 for axonal membrane and iii) Label 3 for cytoplasm. When working with the provided training the third class is to be added (see red rectangle) before importing the provided labels. In order to export/import labels right-click on _Labels_ (see purple rectangle). The import/export step is performed image to image. Different images from the _Input Data_ can be selected through the _Current View_ drop-down menu (see green rectangle).
 
 **Prediction Export**
 
@@ -71,7 +71,7 @@ First steps of the bioimage analysis workflow are to be performed using the _For
 
 **Input Data**
 
-* Click on the _Add new.._ dropdown menu
+* Click on the _Add new.._ dropdown menu located in the _Raw Data_ tab
 * Click on _Add separate Image(s)..._
 * Browse a few random files from your image dataset
 
@@ -87,9 +87,51 @@ First steps of the bioimage analysis workflow are to be performed using the _For
 
 **Batch Processing**
 
-# **Object classification**
+# **Object classification [Inputs: Raw Data, Pixel Prediction Map]**
 1. Start [Ilastik](https://www.ilastik.org/)[4]
 2. Create a new _Object Classification_ project
+3. Set the workflow modules:
+
+**Input Data**
+
+* Click on the _Add new.._ dropdown menu located in the _Raw Data_ tab
+* Click on _Add separate Image(s)..._
+* Browse a few random files from your image dataset
+* Select the _Prediction Maps_ tab
+* Add the Pixel Prediction Map corresponding to each Raw Data
+* Check that all the Raw Data files are linked properly to its corresponding Pixel Prediction Map
+
+**Threshold and Size Filter** (see Figure 3)
+
+* Select _Simple_ in the _Method_ dropdown menu
+* Select _1_ in the _Input_ dropdown menu
+* Set _0.6_ in the two _Smooth_ boxes
+* Set _2500_ in the _Min Size Filter_ box
+* Set _1000000_ in the _Max Size Filter_ box
+
+![Snag_26dad41f](https://user-images.githubusercontent.com/39589980/58541240-571fff80-81fb-11e9-9179-3d436db9009f.png)
+
+**Figure 3.** _Threshold and Size Filter_ module set to perform the axon segmentation.
+
+**Object Feature Selection**
+
+* Click on _Select Features_
+* Click on _All excl. Location_
+* Click _OK_
+
+**Object Classification**
+
+* Click on _Add Label_ to have three different labels
+* Train the classifier labeling (use the **brush**) only white masks located inside the myelin sheath. **NOTE THAT THE LABELS MUST BE SORTED AS FOLLOWS: i) Label 1 for large axons, ii) Label 2 for samall axons and iii) Label 3 for cytoplasmic tongues** (see Figure 4A)
+* Click on _Live Update_ to check how the classifier is performing (see Figure 4B). If necessary, try to improve the classification
+* Change the _Current View_ to check how the classifier is performing over different images. Use different images to complete the training
+
+**A**
+![Snag_27007fbd](https://user-images.githubusercontent.com/39589980/58544191-17f4ad00-8201-11e9-9e09-7cb9f5611584.png)
+**B**
+![Snag_2703f23e](https://user-images.githubusercontent.com/39589980/58544472-9ea98a00-8201-11e9-9c2b-0706b19d3348.png)
+
+**Figure 4.** Object classification training
 
 # **User inspection**
 1. Start [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/) [1-3]
