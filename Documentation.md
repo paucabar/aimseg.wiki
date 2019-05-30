@@ -191,9 +191,9 @@ Once installed proceed as follows:
 7. A _Field of view_ dialogue box is to pop-up
 8. Select an image to analyze in the _Process_ drop-down menu
 9. Wait while the Pixel Probability Map is imported and processed (it may take a few seconds)
-10. The process will stop to allow the user inspection
+10. The process will stop to allow the user inspection of the suggested **Inner myelin ROI set**
 
-> 
+At this step the macro will wait for the user's confirmation to continue the process. The _Composite_inner_ image will be the active image by default. _Composite_inner_ is a Colour Composite Image [7] with three channels: i) a red overlay of the suggested inner myelin ROI, ii) a blue overlay of other masks formed by pixels classified as non-myelin (i.e. potential candidates to be added as inner myelin ROI)  and iii) the raw data (original grayscale image). In addition, the _ROI Manager_ shows the ROI corresponding to the red overlay on the image. The user can add, delete or edit the inner myelin ROI on this image and then continue with the process.
 
 **A**
 
@@ -204,6 +204,49 @@ Once installed proceed as follows:
 ![Snag_29f1f3e4](https://user-images.githubusercontent.com/39589980/58596367-0ef0f380-8274-11e9-9758-060fa569c621.png)
 
 **Figure 6.**
+
+> Add an ROI from the blue overlay:
+> * Set the _Wand Tool_ in the ImageJ toolbar [8]. Note that the _Wand Tool_ is set by default
+> * Set the _blue_ channel using the scroll bar at the bottom of the image window. Note that the blue channel is set by default
+> * Click on the blue overlay
+> * A selection is to be created outlining the blue overlay
+> * Add the selection to the _ROI Manager_: press the _Add_ button on the _ROI Manager_ or use the shortcut `[t]`
+> 
+> Add an ROI using the _Freehand Tool_:
+> * Set the _Freehand Tool_ in the ImageJ toolbar [8]
+> * Create a selection
+> * Add the selection to the _ROI Manager_: press the _Add_ button on the _ROI Manager_ or use the shortcut `[t]`
+> 
+> Add an ROI using the _Freehand Line Tool_ (only for extremely thin axons that are to be counted but no measured):
+> * Right-click on the _Straight Line Tool_ in the ImageJ toolbar [8]
+> * Select the _Freehand Line Tool_ in the dropdown menu
+> * Create a selection
+> * Add the selection to the _ROI Manager_: press the _Add_ button on the _ROI Manager_ or use the shortcut `[t]`
+> 
+> Delete an ROI:
+> * Select the ROI label (number in the centroid coordinates)
+> * Delete the ROI: press the _Delete_ button on the _ROI Manager_ or use the `[Delete]` key
+> 
+> Edit an ROI (addition):
+> * Set the _Freehand Tool_ in the ImageJ toolbar [8]
+> * Select the ROI label (number in the centroid coordinates)
+> * Hold down the `[Shift]` key while adding (next step)
+> * Create the selection to be added
+> * Press the _Update_ button on the _ROI Manager_
+> 
+> Edit an ROI (deletion):
+> * Set the _Freehand Tool_ in the ImageJ toolbar [8]
+> * Select the ROI label (number in the centroid coordinates)
+> * Hold down the `[Alt]` key while subtracting (next step)
+> * Create the selection to be deleted. Note that only the overlying area will be removed (i.e. mouse is **NOT A KNIFE**)
+> * Press the _Update_ button on the _ROI Manager_
+> 
+> Some tips to keep in mind while inspecting the ROI set:
+> * This first ROI set will be used to count myelinated axons. Therefore, make sure that both the axons that must be measured and those that do not have their ROI
+> * Do not waste time improving the selection of axons that should not be measured
+> * Use the _Channels_ window [Image>Color>Channels Tool...] to switch on/off the colour overlays (Channel 1 for red, Channel 2 for blue) in order to show the raw data (Channel 3)
+> * Use _Select None_ command [Edit>Selection>Select None] to deactivate a selection in the active image (e.g. when the _Wand Tool_ selects a region you are not keen on). Shortcut [Ctrl+Shift+A]
+> * Use _Restore Selection_ command [Edit>Selection>Restore Selection] to restore the previous selection to its original position. Shortcut [Ctrl+Shift+E]
 
 # **Results table**
 
@@ -220,3 +263,5 @@ Last step of the bioimage analysis workflow is to be performed using the _Result
 4. Sommer C, Strähle C, Köthe U, Hamprecht FA (2011). [Ilastik: Interactive learning and segmentation toolkit](https://ieeexplore.ieee.org/document/5872394). Eighth IEEE International Symposium on Biomedical Imaging. Proceedings, 230-233.
 5. [Update Sites](https://imagej.net/Update_Sites)
 6. [Following an aupdate site](https://imagej.net/Following_an_update_site)
+7. [Color Image Processing](https://imagej.net/Color_Image_Processing#Color_Composite_Images)
+8. [Tools](https://imagej.nih.gov/ij/docs/tools.html#lines)
