@@ -163,25 +163,24 @@ First steps of the bioimage analysis workflow are to be performed using the _For
 
 # **User inspection**
 
-User inspection steps of the bioimage analysis workflow are to be performed using the _G_ratio_ ImageJ Macro. By doing this, the macro will i) list the images contained in the **work folder** (chosen by the user), ii) ask the user to select one to work with, iii) try to find the different g-ratio regions to be measured and iv) allow the user inspection and correction of those regions. The output will be saved in the **work folder** as three diferent ROI sets per image: axon outlines, myelin inner outlines and myelin outer outlines.
+User inspection steps of the bioimage analysis workflow are to be performed using the _G_ratio_ ImageJ Macro. By doing this, the macro will i) list the images contained in the **work folder** (chosen by the user), ii) ask the user to select one to work with, iii) try to find the different g-ratio regions of interest (ROI) to be measured and iv) allow the user inspection and correction of those ROI. The output will be saved in the **work folder** as three diferent ROI sets per image: axon outlines, myelin inner outlines and myelin outer outlines.
 
-Please note that the _G_ratio_ ImageJ Macro **requires** the _ilastik_ and _Morphology_ plugins. If you need to install any of these plugins follow the instructions below:
-
-1. Start [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/) [1-3]
-2. Run the _Update..._ command (Help>Update...)
-3. The _ImageJ Updater_ window is to pop-up
-4. Click on _Manage update sites_ (see Image 5)
-5. Check the _ilastik_ site
-6. Check the _Morphology_ site
-7. Click on _Close_ (**DO NOT** click on _Add update site_)
-8. Click on _Apply changes_
-9. Restart ImageJ/FIJI
+> Please note that the _G_ratio_ ImageJ Macro **requires** the _ilastik_ and _Morphology_ plugins. If you already have the plugins installed you can skip this step. Otherwise the process will stop to indicate the missing plugins and how to install them. To prevent the macro from stopping you can add the update sites [5, 6] of the plugins according to the instructions below:
+> 1. Start [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/) [1-3]
+> 2. Run the _Update..._ command (Help>Update...)
+> 3. The _ImageJ Updater_ window is to pop-up
+> 4. Click on _Manage update sites_ (see Image 5)
+> 5. Check the _ilastik_ update site
+> 6. Check the _Morphology_ update site
+> 7. Click on _Close_ (**DO NOT** click on _Add update site_)
+> 8. Click on _Apply changes_
+> 9. Restart ImageJ/FIJI
 
 ![Snag_29e5797f](https://user-images.githubusercontent.com/39589980/58595799-27f8a500-8272-11e9-8c32-1c72b591c702.png)
 
-**Figure 5.** _Manage update sites_ window
+**Figure 5.** _Manage update sites_ window. "An update site is a web space used by the _Updater_ which enables users to share their macros, scripts and plugins with other researchers" [5]. By adding an update site the macros, scripts and plugins maintained there will be installed and updated just like core ImageJ plugins.
 
-If you already have the plugins installed you can skip this step. Otherwise the process will stop to indicate the missing plugins and how to install them. Once installed restart ImageJ/FIJI and proceed as follows:
+Once installed proceed as follows:
 
 1. Start ImageJ/FIJI
 2. Drag and drop the _G_ratio.ijm_ file into the ImageJ bar
@@ -194,8 +193,17 @@ If you already have the plugins installed you can skip this step. Otherwise the 
 9. Wait while the Pixel Probability Map is imported and processed (it may take a few seconds)
 10. The process will stop to allow the user inspection
 
+> 
+
+**A**
+
 ![Snag_29f1cc09](https://user-images.githubusercontent.com/39589980/58596358-08fb1280-8274-11e9-94a3-5d9e19f038df.png)
+
+**B**
+
 ![Snag_29f1f3e4](https://user-images.githubusercontent.com/39589980/58596367-0ef0f380-8274-11e9-9758-060fa569c621.png)
+
+**Figure 6.**
 
 # **Results table**
 
@@ -209,4 +217,6 @@ Last step of the bioimage analysis workflow is to be performed using the _Result
 1. Schneider CA, Rasband WS, Eliceiri KW (2012). [NIH Image to ImageJ: 25 years of image analysis](https://www.nature.com/articles/nmeth.2089). Nat Methods. 9(7): 671-675.
 2. Rueden CT, Schindelin J, Hiner MC, DeZonia BE, Walter AE, Arena ET, Eliceiri KW (2017). [ImageJ2: ImageJ for the next generation of scientific image data](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-017-1934-z). BMC Bioinformatics. doi: 10.1186/s12859-017-1934-z.
 3. Schindelin J, Arganda-Carreras I, Frise E, Kaynig V, Longair M, Pietzsch T, Preibisch S, Rueden C, Saalfeld S, Schmid B, Tinevez JY, White DJ, Hartenstein V, Eliceiri K, Tomancak P, Cardona A.(2012). [Fiji: an open-source platform for biological-image analysis](https://www.nature.com/articles/nmeth.2019). Nat Methods. doi: 10.1038/nmeth.2019.
-4. Sommer C, Strähle C, Köthe U, Hamprecht FA (2011). [Ilastik: Interactive learning and segmentation toolkit](https://ieeexplore.ieee.org/document/5872394). Eighth IEEE International Symposium on Biomedical Imaging. Proceedings, 230-233
+4. Sommer C, Strähle C, Köthe U, Hamprecht FA (2011). [Ilastik: Interactive learning and segmentation toolkit](https://ieeexplore.ieee.org/document/5872394). Eighth IEEE International Symposium on Biomedical Imaging. Proceedings, 230-233.
+5. [Update Sites](https://imagej.net/Update_Sites)
+6. [Following an aupdate site](https://imagej.net/Following_an_update_site)
