@@ -124,6 +124,9 @@ First steps of the bioimage analysis workflow are to be performed using the _For
 * Click on _Add Label_ to have three different labels
 * Train the classifier labeling the white masks obtained through the _Threshold and Size Filter_ module. Use the **brush** to assign labels to different masks or the eraser to eliminate them
 * **NOTE THAT THE LABELS MUST BE SORTED AS FOLLOWS:** i) Label 1 for large axons, ii) Label 2 for samall axons and iii) Label 3 for cytoplasmic tongues (see Figure 4A)
+* Click on _Live Update_ to check how the classifier is performing (see Figure 4B). If necessary, try to improve the classification
+* Change the _Current View_ to check how the classifier is performing over different images and use them to complete the training
+
 >  **Some tips to keep in mind while training the classifier:**
 > 1. Ignore incomplete axons (touching the image edges)
 > 2. Ignore axons that you would not use to measure the g-ratio (e.g. bad quality axons)
@@ -131,9 +134,6 @@ First steps of the bioimage analysis workflow are to be performed using the _For
 > 4. Label axon masks with and without holes (e.g. mitochondria)
 > 5. Label elongated axons to distinguish them from cytoplasmic tongues
 > 6. In later steps, neighboring masks classified as axons will be merged. Therefore, if for some reason there are axons composed of several masks label them all as axons
-
-* Click on _Live Update_ to check how the classifier is performing (see Figure 4B). If necessary, try to improve the classification
-* Change the _Current View_ to check how the classifier is performing over different images and use them to complete the training
 
 **A**
 ![Snag_27007fbd](https://user-images.githubusercontent.com/39589980/58544191-17f4ad00-8201-11e9-9e09-7cb9f5611584.png)
@@ -191,35 +191,33 @@ Once installed proceed as follows:
 7. A _Field of view_ dialogue box is to pop-up
 8. Select an image to analyze in the _Process_ drop-down menu
 9. Wait while the Pixel Probability Map is imported and processed (it may take a few seconds)
-10. The process will stop to allow the user inspection of the suggested **Inner myelin ROI set**
+10. The process will stop to allow the user inspection at three different stages
 
-At this step the macro will wait for the user's confirmation to continue the process. The _Composite_inner_ image will be the active image by default. _Composite_inner_ is a Colour Composite Image [7] with three channels: i) a red overlay of the suggested inner myelin ROI, ii) a blue overlay of other masks formed by pixels classified as non-myelin (i.e. potential candidates to be added as inner myelin ROI)  and iii) the raw data (original grayscale image). In addition, the _ROI Manager_ shows the ROI corresponding to the red overlay on the image. The user can add, delete or edit the inner myelin ROI on this image and then continue with the process.
+**Stage 1. Inner myelin outlines**
 
-**A**
+The active image  is a Colour Composite Image [7] with three channels: i) a red overlay of the suggested inner myelin ROI, ii) a blue overlay of the masks rejected as inner myelin (i.e. potential candidates to be added as  ROI)  and iii) the raw data (original grayscale image). In addition, the _ROI Manager_ shows the inner myelin outlines on the image (see Figure 6A). As mentioned above, the macro will wait for the user's confirmation to continue the process. Before that, the user can add, delete or edit the ROI set.
 
-![Snag_29f1cc09](https://user-images.githubusercontent.com/39589980/58596358-08fb1280-8274-11e9-94a3-5d9e19f038df.png)
-
-**B**
-
-![Snag_29f1f3e4](https://user-images.githubusercontent.com/39589980/58596367-0ef0f380-8274-11e9-9758-060fa569c621.png)
+![montage steps](https://user-images.githubusercontent.com/39589980/58670535-b5ee9180-833f-11e9-81ca-b97627ecaa0e.png)
 
 **Figure 6.**
 
+> **How to modify the ROI set**
+> 
 > Add an ROI from the blue overlay:
-> * Set the _Wand Tool_ in the ImageJ toolbar [8]. Note that the _Wand Tool_ is set by default
-> * Set the _blue_ channel using the scroll bar at the bottom of the image window. Note that the blue channel is set by default
+> * Set the _Wand Tool_ in the ImageJ toolbar (see Figure 7). Note that the _Wand Tool_ is set by default
+> * Set the _blue_ channel using the scroll bar at the bottom of the image window (see Figure 6A). Note that the blue channel is set by default
 > * Click on the blue overlay
 > * A selection is to be created outlining the blue overlay
 > * Add the selection to the _ROI Manager_: press the _Add_ button on the _ROI Manager_ or use the shortcut `[t]`
 > 
 > Add an ROI using the _Freehand Tool_:
-> * Set the _Freehand Tool_ in the ImageJ toolbar [8]
+> * Set the _Freehand Tool_ in the ImageJ toolbar (see Figure 7)
 > * Create a selection
 > * Add the selection to the _ROI Manager_: press the _Add_ button on the _ROI Manager_ or use the shortcut `[t]`
 > 
 > Add an ROI using the _Freehand Line Tool_ (only for extremely thin axons that are to be counted but no measured):
-> * Right-click on the _Straight Line Tool_ in the ImageJ toolbar [8]
-> * Select the _Freehand Line Tool_ in the dropdown menu
+> * Right-click on the _Line selection tools_ in the ImageJ toolbar (see Figure 7)
+> * Switch the _Freehand Line Tool_ in the dropdown menu
 > * Create a selection
 > * Add the selection to the _ROI Manager_: press the _Add_ button on the _ROI Manager_ or use the shortcut `[t]`
 > 
@@ -228,14 +226,14 @@ At this step the macro will wait for the user's confirmation to continue the pro
 > * Delete the ROI: press the _Delete_ button on the _ROI Manager_ or use the `[Delete]` key
 > 
 > Edit an ROI (addition):
-> * Set the _Freehand Tool_ in the ImageJ toolbar [8]
+> * Set the _Freehand Tool_ in the ImageJ toolbar (see Figure 7)
 > * Select the ROI label (number in the centroid coordinates)
 > * Hold down the `[Shift]` key while adding (next step)
 > * Create the selection to be added
 > * Press the _Update_ button on the _ROI Manager_
 > 
 > Edit an ROI (deletion):
-> * Set the _Freehand Tool_ in the ImageJ toolbar [8]
+> * Set the _Freehand Tool_ in the ImageJ toolbar (see Figure 7)
 > * Select the ROI label (number in the centroid coordinates)
 > * Hold down the `[Alt]` key while subtracting (next step)
 > * Create the selection to be deleted. Note that only the overlying area will be removed (i.e. mouse is **NOT A KNIFE**)
@@ -247,6 +245,10 @@ At this step the macro will wait for the user's confirmation to continue the pro
 > * Use the _Channels_ window [Image>Color>Channels Tool...] to switch on/off the colour overlays (Channel 1 for red, Channel 2 for blue) in order to show the raw data (Channel 3)
 > * Use _Select None_ command [Edit>Selection>Select None] to deactivate a selection in the active image (e.g. when the _Wand Tool_ selects a region you are not keen on). Shortcut [Ctrl+Shift+A]
 > * Use _Restore Selection_ command [Edit>Selection>Restore Selection] to restore the previous selection to its original position. Shortcut [Ctrl+Shift+E]
+
+![toolbar notes](https://user-images.githubusercontent.com/39589980/58672592-079b1a00-8348-11e9-89b1-676f4f39df28.png)
+
+**Figure 7.** ImageJ toolbar [8].
 
 # **Results table**
 
