@@ -201,50 +201,50 @@ The active image  is a Colour Composite Image [7] with three channels: i) a red 
 
 **Figure 6.**
 
-> **How to modify the ROI set**
-> 
-> Add an ROI from the blue overlay:
-> * Set the _Wand Tool_ in the ImageJ toolbar (see Figure 7). Note that the _Wand Tool_ is set by default
-> * Set the _blue_ channel using the scroll bar at the bottom of the image window (see Figure 6A). Note that the blue channel is set by default
-> * Click on the blue overlay
-> * A selection is to be created outlining the blue overlay
-> * Add the selection to the _ROI Manager_: press the _Add_ button on the _ROI Manager_ or use the shortcut `[t]`
-> 
-> Add an ROI using the _Freehand Tool_:
-> * Set the _Freehand Tool_ in the ImageJ toolbar (see Figure 7)
-> * Create a selection
-> * Add the selection to the _ROI Manager_: press the _Add_ button on the _ROI Manager_ or use the shortcut `[t]`
-> 
-> Add an ROI using the _Freehand Line Tool_ (only for extremely thin axons that are to be counted but no measured):
-> * Right-click on the _Line selection tools_ in the ImageJ toolbar (see Figure 7)
-> * Switch the _Freehand Line Tool_ in the dropdown menu
-> * Create a selection
-> * Add the selection to the _ROI Manager_: press the _Add_ button on the _ROI Manager_ or use the shortcut `[t]`
-> 
-> Delete an ROI:
-> * Select the ROI label (number in the centroid coordinates)
-> * Delete the ROI: press the _Delete_ button on the _ROI Manager_ or use the `[Delete]` key
-> 
-> Edit an ROI (addition):
-> * Set the _Freehand Tool_ in the ImageJ toolbar (see Figure 7)
-> * Select the ROI label (number in the centroid coordinates)
-> * Hold down the `[Shift]` key while adding (next step)
-> * Create the selection to be added
-> * Press the _Update_ button on the _ROI Manager_
-> 
-> Edit an ROI (deletion):
-> * Set the _Freehand Tool_ in the ImageJ toolbar (see Figure 7)
-> * Select the ROI label (number in the centroid coordinates)
-> * Hold down the `[Alt]` key while subtracting (next step)
-> * Create the selection to be deleted. Note that only the overlying area will be removed (i.e. mouse is **NOT A KNIFE**)
-> * Press the _Update_ button on the _ROI Manager_
-> 
-> Some tips to keep in mind while inspecting the ROI set:
+**How to modify the ROI set**
+ 
+Add an ROI from the blue overlay:
+* Set the _Wand Tool_ in the ImageJ toolbar (see Figure 7). Note that the _Wand Tool_ is set by default
+* Set the _blue_ channel using the scroll bar at the bottom of the image window (see Figure 6A). Note that the blue channel is set by default
+* Click on the blue overlay
+* A selection is to be created outlining the blue overlay
+* Add the selection to the _ROI Manager_: press the _Add_ button on the _ROI Manager_ or use the shortcut `[t]`
+ 
+Add an ROI using the _Freehand Tool_:
+* Set the _Freehand Tool_ in the ImageJ toolbar (see Figure 7)
+* Create a selection
+* Add the selection to the _ROI Manager_: press the _Add_ button on the _ROI Manager_ or use the shortcut `[t]`
+ 
+Add an ROI using the _Freehand Line Tool_ (only for extremely thin axons that are to be counted but no measured):
+* Right-click on the _Line selection tools_ in the ImageJ toolbar (see Figure 7)
+* Switch the _Freehand Line Tool_ in the dropdown menu
+* Create a selection
+* Add the selection to the _ROI Manager_: press the _Add_ button on the _ROI Manager_ or use the shortcut `[t]`
+ 
+Delete an ROI:
+* Select the ROI label (number in the centroid coordinates)
+* Delete the ROI: press the _Delete_ button on the _ROI Manager_ or use the `[Delete]` key
+ 
+Edit an ROI (addition):
+* Set the _Freehand Tool_ in the ImageJ toolbar (see Figure 7)
+* Select the ROI label (number in the centroid coordinates)
+* Hold down the `[Shift]` key while adding (next step)
+* Create the selection to be added
+* Press the _Update_ button on the _ROI Manager_
+ 
+Edit an ROI (subtraction):
+* Set the _Freehand Tool_ in the ImageJ toolbar (see Figure 7)
+* Select the ROI label (number in the centroid coordinates)
+* Hold down the `[Alt]` key while subtracting (next step)
+* Create the selection to be subtracted. Note that only the overlying area will be removed (i.e. mouse is **NOT A KNIFE**)
+* Press the _Update_ button on the _ROI Manager_
+ 
+> Some tips to keep in mind while inspecting the ROI set at _Stage 1. Inner myelin outlines_:
 > * This first ROI set will be used to count myelinated axons. Therefore, make sure that both the axons that must be measured and those that do not have their ROI
 > * Do not waste time improving the selection of axons that should not be measured
-> * Use the _Channels_ window [Image>Color>Channels Tool...] to switch on/off the colour overlays (Channel 1 for red, Channel 2 for blue) in order to show the raw data (Channel 3)
-> * Use _Select None_ command [Edit>Selection>Select None] to deactivate a selection in the active image (e.g. when the _Wand Tool_ selects a region you are not keen on). Shortcut [Ctrl+Shift+A]
-> * Use _Restore Selection_ command [Edit>Selection>Restore Selection] to restore the previous selection to its original position. Shortcut [Ctrl+Shift+E]
+> * Use the _Channels_ window [Image>Color>Channels Tool...] to switch on/off the colour overlays (Channel 1 for red, Channel 2 for blue). Do not switch off the raw data (Channel 3)
+> * Use _Select None_ command [Edit>Selection>Select None] to deactivate a selection in the active image (e.g. when the _Wand Tool_ selects a region you are not keen on). Shortcut `[Shift+A]`
+> * Use _Restore Selection_ command [Edit>Selection>Restore Selection] to restore the previous selection to its original position. Shortcut `[Shift+E]`
 
 ![toolbar notes](https://user-images.githubusercontent.com/39589980/58672592-079b1a00-8348-11e9-89b1-676f4f39df28.png)
 
