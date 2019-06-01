@@ -1,4 +1,4 @@
-# **Install**
+# **Installation**
 
 1. Start [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/) [1-3]
 2. Start the ImageJ Updater [Help>Update...]
@@ -21,12 +21,29 @@
 
 **Figure 1.** _Manage update sites_ window. An update site is a web space used by the _ImageJ Updater_ which enables users to share their macros, scripts and plugins. By adding an update site the macros, scripts and plugins maintained there will be installed and updated just like core ImageJ plugins.
 
-# **Format transformation**
-**PLEASE SKIP THIS STEP IF THE IMAGE FORMAT OF YOUR DATASET IS ALREADY SUITABLE TO BE USED AS ILASTIK WORKFLOW INPUT**
+# **Format transformation (optional)**
+**Supported File Formats**
 
-First steps of the bioimage analysis workflow are to be performed using the _Format_transformation_ ImageJ Macro. By doing this, the files contained in the **work folder** (chosen by the user) will be converted to 8-bit and saved as TIF files in a new folder named _Ilastik_suited_datset_ and located in the same directory as the **work folder**.
+Ilastik supports the following image formats:
+* Hierarchical Data Format 5 (h5, hdf5, ilp)
+* Microsoft Windows bitmap image file (bmp)
+* OpenEXR high dynamic range image format (exr)
+* CompuServe graphics interchange format; 8-bit color (gif)
+* Joint Photographic Experts Group JFIF format; compressed 24-bit color (jpeg or jpg)
+* Tagged Image File Format (tif or tiff)
+* SUN Rasterfile (ras)
+* Portable Network Graphic (png)
+* Portable bitmap format (black and white) (pbm)
+* Portable graymap format (gray scale) (pgm)
+* Portable pixmap format (color) (ppm)
+* Portable anymap (pnm)
+* Radiance RGBE high dynamic range image format (hdr)
+* Khoros Visualization image file (xv)
+* NumPy binary array files (npy)
 
-1. Start [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/) [1-3]
+Therefore if the format of your image dataset is not one of those supported by Ilastik you will have to perform this additional step with[ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/). The aim here is to convert the entire image dataset into **tif** files with a bit depth of **8-bit**. In order to preserve the original data the new files are saved in a new folder (from now on the **work folder**). Please skip this step if the image format of your dataset is already supported by Ilastil.
+
+1. Start _Format transformation_ (Plugins>G-ratio>Format transformation)
 2. Drag and drop the _Format_transformation.ijm_ file into the ImageJ bar
 3. Run the macro
 4. A _Choose a Directory_ dialog window is to pop-up
