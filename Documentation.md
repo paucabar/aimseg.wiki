@@ -4,11 +4,11 @@
 2. Start the ImageJ Updater [Help>Update...]
 3. Click on _Manage update sites_
 4. Click on _Add update site_ (see Figure 1)
-5. A _New_ row is to be created at the bottom of the list
+5. A _New_ row is to be created at the bottom of the update sites list
 6. Type **NeuroMol Lab** in the _Name_ column
 7. Type **http://sites.imagej.net/Paucabar/** in the _URL_ column
 
-> Please note that the _G_ratio_ ImageJ Macro **requires** the _ilastik_ and _Morphology_ plugins. If you already have the plugins installed you can skip this step. Otherwise the process will stop to indicate the missing plugins and how to install them. To prevent the macro from stopping you can add the update sites [5, 6] of the plugins according to the instructions below:
+> Please note that the _G_ratio_ ImageJ Macro **requires** the _ilastik_ and _Morphology_ plugins. If you already have the plugins installed you can skip this step. Otherwise the process will stop to indicate the missing plugins and how to install them. To prevent the macro from stopping you can add the update sites of the plugins according to the instructions below:
 > 
 > * Check the _ilastik_ update site
 > * Check the _Morphology_ update site
@@ -19,13 +19,8 @@
 
 ![Snag_29e5797f](https://user-images.githubusercontent.com/39589980/58595799-27f8a500-8272-11e9-8c32-1c72b591c702.png)
 
-**Figure 1.** _Manage update sites_ window. An update site is a web space used by the _Updater_ which enables users to share their macros, scripts and plugins with other researchers. By adding an update site the macros, scripts and plugins maintained there will be installed and updated just like core ImageJ plugins.
+**Figure 1.** _Manage update sites_ window. An update site is a web space used by the _ImageJ Updater_ which enables users to share their macros, scripts and plugins. By adding an update site the macros, scripts and plugins maintained there will be installed and updated just like core ImageJ plugins.
 
-# **Download**
-1. Access the [G_ratio](https://github.com/paucabar/G_ratio) GitHub repository
-2. Click on the _Clone or download_ dropdown menu
-3. Click on _Download ZIP_
-4. Unzip files (Unzip Software is to be used, e.g.: WinRAR, 7-Zip...)
 # **Format transformation**
 **PLEASE SKIP THIS STEP IF THE IMAGE FORMAT OF YOUR DATASET IS ALREADY SUITABLE TO BE USED AS ILASTIK WORKFLOW INPUT**
 
@@ -40,6 +35,14 @@ First steps of the bioimage analysis workflow are to be performed using the _For
 5. Wait until the macro is done (it may take a few seconds)
 
 # **Pixel classification (provided training)**
+**Download**
+1. Access the [G_ratio](https://github.com/paucabar/G_ratio) repository on GitHub
+2. Click on the _Clone or download_ dropdown menu
+3. Click on _Download ZIP_
+4. Unzip files (Unzip Software is to be used, e.g.: WinRAR, 7-Zip...)
+
+**Create an Ilastik project**
+
 1. Start [Ilastik](https://www.ilastik.org/) [4]
 2. Create a new _Pixel Classification_ project
 3. Set the workflow modules:
@@ -48,17 +51,17 @@ First steps of the bioimage analysis workflow are to be performed using the _For
 
 * Click on the _Add new.._ dropdown menu located in the _Raw Data_ tab
 * Click on _Add separate Image(s)..._
-* Browse the files from the _raw_data_ folder (downloaded from the [G_ratio](https://github.com/paucabar/G_ratio) GitHub repository)
+* Browse the files from the _raw_data_ folder (downloaded from the [G_ratio](https://github.com/paucabar/G_ratio) repository)
 
 **Feature Selection**
 
 * Click on _Select Features..._
-* Suggested features (see Figure 1): select all features (**Color/Intensity**, **Edge** and **Texture**) and the following **Sigma**: 0.70, 1.00, 1.60, 3.50, 5.00
+* Suggested features (see Figure 2): select all features (**Color/Intensity**, **Edge** and **Texture**) and the following **Sigma**: 0.70, 1.00, 1.60, 3.50, 5.00
 * Click _OK_
 
 ![Select Features plus](https://user-images.githubusercontent.com/39589980/58385715-ec9d7280-7ff4-11e9-81c1-06a616bcffc6.png)
 
-**Figure 1.** _Features_ dialogue box displaying the suggested features selected.
+**Figure 2.** _Features_ dialogue box displaying the suggested features selected.
 
 **Training**
 
