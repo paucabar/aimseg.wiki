@@ -41,15 +41,15 @@ Ilastik supports the following image formats:
 * Khoros Visualization image file (xv)
 * NumPy binary array files (npy)
 
-Therefore if the format of your image dataset is not one of those supported by Ilastik you will have to perform this additional step with[ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/). The aim here is to convert the entire image dataset into **tif** files with a bit depth of **8-bit**. In order to preserve the original data the new files are saved in a new folder (from now on the **work folder**). Please skip this step if the image format of your dataset is already supported by Ilastil.
+Therefore if the format of your image dataset is not one of those supported by Ilastik you will have to perform this additional step with [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/). The aim here is to convert the entire image dataset into **tif** files with a bit depth of **8-bit**. In order to preserve the original data the new files are saved in a new folder (from now on the **work folder**). Please skip this step if the image format of your dataset is already supported by Ilastil.
 
-1. Start _Format transformation_ (Plugins>G-ratio>Format transformation)
-2. Drag and drop the _Format_transformation.ijm_ file into the ImageJ bar
-3. Run the macro
-4. A _Choose a Directory_ dialog window is to pop-up
-5. Choose the directory containing the image dataset to transform (**work folder**)
-6. Click on _Select_
-5. Wait until the macro is done (it may take a few seconds)
+1. Start the _Format transformation_ (Plugins>G-ratio>Format transformation)
+2. A dialog window is to pop-up
+3. Browse the **directory** containing the image dataset to be transformed
+4. Type a **postfix** (the **work folder** is to be named after the original folder adding the postfix separated by an underscore)
+5. _OK_
+6. Wait until the macro is done (it may take a few seconds)
+7. Find the **work folder** in the parent directory of the original folder
 
 # **Pixel classification (provided training)**
 **Download**
