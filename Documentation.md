@@ -221,7 +221,7 @@ The active image  is a Colour Composite Image with three channels: i) a red over
 
 ![montage steps](https://user-images.githubusercontent.com/39589980/58670535-b5ee9180-833f-11e9-81ca-b97627ecaa0e.png)
 
-**Figure 6.** Active images of the three different user inspection stages
+**Figure 6.** Active images of the three different user inspection stages: **A)** inner myelin outlines, **B)** outer myelin outlines and **C)** axon outlines.
 
 **How to modify the ROI set**
  
@@ -240,7 +240,7 @@ Add an ROI using the _Freehand Tool_:
 Add an ROI using the _Freehand Line Tool_ (only for extremely thin axons that are to be counted but no measured):
 * Right-click on the _Line selection tools_ in the ImageJ toolbar (see Figure 7)
 * Switch the _Freehand Line Tool_ in the dropdown menu
-* Create a selection
+* Create a selection (see Figure 8)
 * Add the selection to the _ROI Manager_: press the _Add_ button on the _ROI Manager_ or use the shortcut `[t]`
  
 Delete an ROI:
@@ -260,7 +260,11 @@ Edit an ROI (subtraction):
 * Hold down the `[Alt]` key while subtracting (next step)
 * Create the selection to be subtracted. Note that only the overlying area will be removed (i.e. mouse is **NOT A KNIFE**)
 * Press the _Update_ button on the _ROI Manager_
- 
+
+![toolbar notes](https://user-images.githubusercontent.com/39589980/58672592-079b1a00-8348-11e9-89b1-676f4f39df28.png)
+
+**Figure 7.** ImageJ toolbar.
+
 > Some tips to keep in mind while inspecting the ROI set at _Stage 1. Inner myelin outlines_:
 > * This first ROI set will be used to count myelinated axons. Therefore, make sure that both the axons that must be measured and those that do not have their ROI
 > * Do not waste time improving the selection of axons that should not be measured
@@ -268,21 +272,19 @@ Edit an ROI (subtraction):
 > * Use _Select None_ command [Edit>Selection>Select None] to deactivate a selection in the active image (e.g. when the _Wand Tool_ selects a region you are not keen on). Shortcut `[Shift+A]`
 > * Use _Restore Selection_ command [Edit>Selection>Restore Selection] to restore the previous selection to its original position. Shortcut `[Shift+E]`
 
-![toolbar notes](https://user-images.githubusercontent.com/39589980/58672592-079b1a00-8348-11e9-89b1-676f4f39df28.png)
-
-**Figure 7.** ImageJ toolbar.
-
 ![frehand line](https://user-images.githubusercontent.com/39589980/58761950-28cb5880-854a-11e9-86de-cde5e62a30f2.png)
 
 **Figure 8.** The _Freehand Line Tool_ is a good option to create ROIs of extremely thin myelinated axons that have to counted but not measured. Additionally, this ROI will likely improve the outer myelin segmentation.
 
 # **Results table**
 
-Last step of the bioimage analysis workflow is to be performed using the _Results_table_ ImageJ Macro. By doing this, the ROI sets contained in the **work folder** (chosen by the user) will be used to generate a results table which will be saved in the **work folder** as a CSV file.
+Last step of the bioimage analysis workflow is to be performed using the _Results_table_ ImageJ Macro. By doing this, the ROI sets contained in the **work folder** (chosen by the user) will be used to generate a results table which will be saved in the **work folder** as a **csv** file.
 
 1. Start [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/) [1-3]
 2. Drag and drop the _Results_table.ijm_ file into the ImageJ bar
-3. Run the macro (it may take several minutes)
+3. Run the macro
+4. Wait until the macro is done (it may take a few minutes)
+5. Find the results table in the **work folder** saved as a **csv** file
 
 # **References**
 1. Schneider CA, Rasband WS, Eliceiri KW (2012). [NIH Image to ImageJ: 25 years of image analysis](https://www.nature.com/articles/nmeth.2089). Nat Methods. 9(7): 671-675.
