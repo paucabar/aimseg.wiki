@@ -82,14 +82,14 @@ Therefore if the format of your image dataset is not one of those supported by I
 
 **Training**
 
-* Click on _Add Label_ (red rectangle in Figure 2) to have three different labels
+* Click on _Add Label_ (red rectangle in Figure 3) to have three different labels
 * In the _Group Visibility_ section (purple rectangle in Figure 2) right-click on _Labels_ to select _Import..._ in the drop-down menu
-* Load the file corresponding to the image selected in the _Current View_ drop-down menu (green rectangle in Figure 2). Browse the files from the _labels_pixel_classification_ folder (downloaded from the [g-ratio-provided-training-](https://github.com/paucabar/g-ratio-provided-training-)
-* Repeat the process with the remaining images. For this purpose, first select a different image in the _Current View_ dropdown menu (green rectangle in Figure 2) and then import the corresponding labels as explained above.
+* Load the file corresponding to the image selected in the _Current View_ drop-down menu (green rectangle in Figure 3). Browse the files from the _labels_pixel_classification_ folder (downloaded from the [g-ratio-provided-training-](https://github.com/paucabar/g-ratio-provided-training-)
+* Repeat the process with the remaining images. For this purpose, first select a different image in the _Current View_ dropdown menu (green rectangle in Figure 3) and then import the corresponding labels as explained above.
 
 ![Training 2](https://user-images.githubusercontent.com/39589980/58495350-90169080-8177-11e9-8d5d-02792d98fc9c.png)
 
-**Figure 2.** Parameters of the _Training_ module of the _Pixel Classification_ workflow are to be set. The workflow classifies the pixels in three classes (see red rectangle). When performing a pixel classification workflow from scratch be aware that the classes must be sorted as follows: i) Label 1 for myelin, ii) Label 2 for axonal membrane and iii) Label 3 for cytoplasm. When working with the provided training the third class is to be added (see red rectangle) before importing the provided labels. In order to export/import labels right-click on _Labels_ (see purple rectangle). The import/export step is performed image to image. Different images from the _Input Data_ can be selected through the _Current View_ drop-down menu (see green rectangle).
+**Figure 3.** Parameters of the _Training_ module of the _Pixel Classification_ workflow are to be set. The workflow classifies the pixels in three classes (see red rectangle). When performing a pixel classification workflow from scratch be aware that the classes must be sorted as follows: i) Label 1 for myelin, ii) Label 2 for axonal membrane and iii) Label 3 for cytoplasm. When working with the provided training the third class is to be added (see red rectangle) before importing the provided labels. In order to export/import labels right-click on _Labels_ (see purple rectangle). The import/export step is performed image to image. Different images from the _Input Data_ can be selected through the _Current View_ drop-down menu (see green rectangle).
 
 **Prediction Export**
 
@@ -133,7 +133,7 @@ Therefore if the format of your image dataset is not one of those supported by I
 # **Object classification [Inputs: Raw Data, Pixel Prediction Map]**
 1. Start [Ilastik](https://www.ilastik.org/)[4]
 2. Create a new _Object Classification_ project
-3. Set the workflow modules:
+3. Set the workflow modules
 
 **Input Data**
 
@@ -144,7 +144,7 @@ Therefore if the format of your image dataset is not one of those supported by I
 * Add the Pixel Prediction Map corresponding to each Raw Data
 * Check that all the Raw Data files are linked properly to its corresponding Pixel Prediction Map
 
-**Threshold and Size Filter** (see Figure 3)
+**Threshold and Size Filter** (see Figure 4)
 
 * Select _Simple_ in the _Method_ dropdown menu
 * Select _1_ in the _Input_ dropdown menu
@@ -154,7 +154,7 @@ Therefore if the format of your image dataset is not one of those supported by I
 
 ![Snag_26dad41f](https://user-images.githubusercontent.com/39589980/58541240-571fff80-81fb-11e9-9179-3d436db9009f.png)
 
-**Figure 3.** _Threshold and Size Filter_ module set to perform the axon segmentation.
+**Figure 4.** _Threshold and Size Filter_ module set to perform the axon segmentation.
 
 **Object Feature Selection**
 
@@ -164,26 +164,23 @@ Therefore if the format of your image dataset is not one of those supported by I
 
 **Object Classification**
 
-* Click on _Add Label_ to have three different labels
-* Train the classifier labeling the white masks obtained through the _Threshold and Size Filter_ module. Use the **brush** to assign labels to different masks or the eraser to eliminate them
-* **NOTE THAT THE LABELS MUST BE SORTED AS FOLLOWS:** i) Label 1 for large axons, ii) Label 2 for samall axons and iii) Label 3 for cytoplasmic tongues (see Figure 4A)
-* Click on _Live Update_ to check how the classifier is performing (see Figure 4B). If necessary, try to improve the classification
-* Change the _Current View_ to check how the classifier is performing over different images and use them to complete the training
+* Click on _Add Label_ to have three different labels (see Figure 5A)
+* Label the white masks (see Figure 5B) to train the classifier. Use the **brush** to assign labels to different masks or the eraser to eliminate them (see Figure 5A)
+* Please note that the labels must me sorted as follows: i) Label 1 for large axons, ii) Label 2 for samall axons and iii) Label 3 for cytoplasmic tongues. It is possible to rename the labels in order to make it clearer (see Figure 5A)
+* Click on _Live Update_ to check how the classifier is performing (see Figure 5C). If necessary, try to improve the classification
+* Change the _Current View_ (see Figure 5A) to check how the classifier is performing over different images and use them to complete the training
 
 >  **Some tips to keep in mind while training the classifier:**
 > 1. Ignore incomplete axons (touching the image edges)
 > 2. Ignore axons that you would not use to measure the g-ratio (e.g. bad quality axons)
-> 3. Just care about white masks located inside the myelin sheath (axons and cytoplasmic tongues of the myelinated axons)
+> 3. Just care about white masks (see Figure 5B) located inside the myelin sheath (axons and cytoplasmic tongues of the myelinated axons)
 > 4. Label axon masks with and without holes (e.g. mitochondria)
 > 5. Label elongated axons to distinguish them from cytoplasmic tongues
 > 6. In later steps, neighboring masks classified as axons will be merged. Therefore, if for some reason there are axons composed of several masks label them all as axons
 
-**A**
-![Snag_27007fbd](https://user-images.githubusercontent.com/39589980/58544191-17f4ad00-8201-11e9-9e09-7cb9f5611584.png)
-**B**
-![Snag_2703f23e](https://user-images.githubusercontent.com/39589980/58544472-9ea98a00-8201-11e9-9c2b-0706b19d3348.png)
+![OC steps](https://user-images.githubusercontent.com/39589980/58761085-56130900-8540-11e9-86c6-b23ee4917ea0.png)
 
-**Figure 4.** Object classification training
+**Figure 5.** Object classification training
 
 **Object Information Export**
 
@@ -206,22 +203,21 @@ Therefore if the format of your image dataset is not one of those supported by I
 
 # **User inspection**
 
-User inspection steps of the bioimage analysis workflow are to be performed using the _G_ratio_ ImageJ Macro. By doing this, the macro will i) list the images contained in the **work folder** (chosen by the user), ii) ask the user to select one to work with, iii) try to find the different g-ratio regions of interest (ROI) to be measured and iv) allow the user inspection and correction of those ROI. The output will be saved in the **work folder** as three diferent ROI sets per image: axon outlines, myelin inner outlines and myelin outer outlines.
+User inspection steps of the bioimage analysis workflow are to be performed using the _G_ratio_ ImageJ Macro. By doing this, the macro will i) list the raw data images contained in the **work folder**, ii) ask the user to select the image to work with, iii) try to find the different g-ratio regions of interest (ROI) to be measured and iv) allow the user inspection and correction of those ROI. The output will be saved in the **work folder** as three diferent ROI sets per image: axon outlines, myelin inner outlines and myelin outer outlines.
 
-1. Start ImageJ/FIJI
-2. Drag and drop the _G_ratio.ijm_ file into the ImageJ bar
-3. Run the macro
-4. A _Choose a Directory_ dialog window is to pop-up
-5. Choose the directory containing the raw data and its corresponding probability map and object prediction images (**work folder**)
-6. Click on _Select_
-7. A _Field of view_ dialogue box is to pop-up
-8. Select an image to analyze in the _Process_ drop-down menu
-9. Wait while the Pixel Probability Map is imported and processed (it may take a few seconds)
-10. The process will stop to allow the user inspection at three different stages
+1. Start [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/) [1-3]
+2. Start the _G-ratio_ (Plugins>G-ratio>G-ratio)
+3. A dialog window is to pop-up
+4. Browse the **directory** containing the image dataset
+5. Click on _Select_
+6. A _Field of view_ dialogue box is to pop-up
+7. Select an image to analyze in the _Process_ dropdown menu
+8. Wait while the Pixel Probability Map is imported and processed (it may take a few seconds)
+9. The process will stop to allow the user inspection at three different stages
 
 **Stage 1. Inner myelin outlines**
 
-The active image  is a Colour Composite Image [7] with three channels: i) a red overlay of the suggested inner myelin ROI, ii) a blue overlay of the masks rejected as inner myelin (i.e. potential candidates to be added as  ROI)  and iii) the raw data (original grayscale image). In addition, the _ROI Manager_ shows the inner myelin outlines on the image (see Figure 6A). As mentioned above, the macro will wait for the user's confirmation to continue the process. Before that, the user can add, delete or edit the ROI set.
+The active image  is a Colour Composite Image with three channels: i) a red overlay of the suggested inner myelin ROI, ii) a blue overlay of the masks rejected as inner myelin (i.e. potential candidates to be added as  ROI)  and iii) the raw data (original grayscale image). In addition, the _ROI Manager_ shows the inner myelin outlines on the image (see Figure 6A). As mentioned above, the macro will wait for the user's confirmation to continue the process. Before that, the user can add, delete or edit the ROI set.
 
 ![montage steps](https://user-images.githubusercontent.com/39589980/58670535-b5ee9180-833f-11e9-81ca-b97627ecaa0e.png)
 
@@ -231,7 +227,7 @@ The active image  is a Colour Composite Image [7] with three channels: i) a red 
  
 Add an ROI from the blue overlay:
 * Set the _Wand Tool_ in the ImageJ toolbar (see Figure 7). Note that the _Wand Tool_ is set by default
-* Set the _blue_ channel using the scroll bar at the bottom of the image window (see Figure 6A). Note that the blue channel is set by default
+* Set the _blue_ channel (channel 2) using the scroll bar at the bottom of the image window (see Figure 6A). Note that the blue channel is set by default
 * Click on the blue overlay
 * A selection is to be created outlining the blue overlay
 * Add the selection to the _ROI Manager_: press the _Add_ button on the _ROI Manager_ or use the shortcut `[t]`
@@ -274,7 +270,7 @@ Edit an ROI (subtraction):
 
 ![toolbar notes](https://user-images.githubusercontent.com/39589980/58672592-079b1a00-8348-11e9-89b1-676f4f39df28.png)
 
-**Figure 7.** ImageJ toolbar [8].
+**Figure 7.** ImageJ toolbar.
 
 # **Results table**
 
