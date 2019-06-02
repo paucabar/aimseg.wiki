@@ -41,7 +41,7 @@ Ilastik supports the following image formats:
 * Khoros Visualization image file (xv)
 * NumPy binary array files (npy)
 
-Therefore if the format of your image dataset is not one of those supported by Ilastik you will have to perform this additional step with [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/). The aim here is to convert the entire image dataset into **tif** files with a bit depth of **8-bit**. In order to preserve the original data the new files are saved in a new folder (from now on the **work folder**). Please skip this step if the image format of your dataset is already supported by Ilastil.
+Therefore if the format of your image dataset is not one of those supported by Ilastik you will have to perform this additional step with [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/). The aim here is to convert the entire image dataset into **tif** files with a bit depth of **8-bit**. In order to preserve the original data the new files are saved in a new folder (from now on the **work folder**). Please skip this step if the image format of your dataset is already one of those supported by Ilastil.
 
 1. Start the _Format transformation_ (Plugins>G-ratio>Format transformation)
 2. A dialog window is to pop-up
@@ -221,7 +221,7 @@ The active image  is a Colour Composite Image with three channels: i) a red over
 
 ![montage steps](https://user-images.githubusercontent.com/39589980/58670535-b5ee9180-833f-11e9-81ca-b97627ecaa0e.png)
 
-**Figure 6.**
+**Figure 6.** Active images of the three different user inspection stages
 
 **How to modify the ROI set**
  
@@ -271,6 +271,10 @@ Edit an ROI (subtraction):
 ![toolbar notes](https://user-images.githubusercontent.com/39589980/58672592-079b1a00-8348-11e9-89b1-676f4f39df28.png)
 
 **Figure 7.** ImageJ toolbar.
+
+![frehand line](https://user-images.githubusercontent.com/39589980/58761950-28cb5880-854a-11e9-86de-cde5e62a30f2.png)
+
+**Figure 8.** The _Freehand Line Tool_ is a good option to create ROIs of extremely thin myelinated axons that have to counted but not measured. Additionally, this ROI will likely improve the outer myelin segmentation.
 
 # **Results table**
 
