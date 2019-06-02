@@ -5,7 +5,7 @@
 3. Click on _Manage update sites_
 4. Click on _Add update site_ (see Figure 1)
 5. A _New_ row is to be created at the bottom of the update sites list
-6. Type **NeuroMol Lab** in the _Name_ column
+6. Type **G-ratio** in the _Name_ column
 7. Type **http://sites.imagej.net/Paucabar/** in the _URL_ column
 
 > Please note that the _G_ratio_ ImageJ Macro **requires** the _ilastik_ and _Morphology_ plugins. If you already have the plugins installed you can skip this step. Otherwise the process will stop to indicate the missing plugins and how to install them. To prevent the macro from stopping you can add the update sites of the plugins according to the instructions below:
@@ -53,7 +53,7 @@ Therefore if the format of your image dataset is not one of those supported by I
 
 # **Pixel classification (provided training)**
 **Download**
-1. Access the [G_ratio](https://github.com/paucabar/G_ratio) repository on GitHub
+1. Access the [g-ratio-provided-training-](https://github.com/paucabar/g-ratio-provided-training-) repository on GitHub
 2. Click on the _Clone or download_ dropdown menu
 3. Click on _Download ZIP_
 4. Unzip files (Unzip Software is to be used, e.g.: WinRAR, 7-Zip...)
@@ -68,7 +68,7 @@ Therefore if the format of your image dataset is not one of those supported by I
 
 * Click on the _Add new.._ dropdown menu located in the _Raw Data_ tab
 * Click on _Add separate Image(s)..._
-* Browse the files from the _raw_data_ folder (downloaded from the [G_ratio](https://github.com/paucabar/G_ratio) repository)
+* Browse the files from the _raw_data_ folder (downloaded from the [g-ratio-provided-training-](https://github.com/paucabar/g-ratio-provided-training-)
 
 **Feature Selection**
 
@@ -84,8 +84,8 @@ Therefore if the format of your image dataset is not one of those supported by I
 
 * Click on _Add Label_ (red rectangle in Figure 2) to have three different labels
 * In the _Group Visibility_ section (purple rectangle in Figure 2) right-click on _Labels_ to select _Import..._ in the drop-down menu
-* Load the file corresponding to the image selected in the _Current View_ drop-down menu (green rectangle in Figure 2). Browse the files from the _labels_pixel_classification_ folder (downloaded from the [G_ratio](https://github.com/paucabar/G_ratio) GitHub repository)
-* Repeat the process with the remaining images. For this purpose, first select a different image in the _Current View_ drop-down menu (green rectangle in Figure 2) and then import the corresponding labels as explained above.
+* Load the file corresponding to the image selected in the _Current View_ drop-down menu (green rectangle in Figure 2). Browse the files from the _labels_pixel_classification_ folder (downloaded from the [g-ratio-provided-training-](https://github.com/paucabar/g-ratio-provided-training-)
+* Repeat the process with the remaining images. For this purpose, first select a different image in the _Current View_ dropdown menu (green rectangle in Figure 2) and then import the corresponding labels as explained above.
 
 ![Training 2](https://user-images.githubusercontent.com/39589980/58495350-90169080-8177-11e9-8d5d-02792d98fc9c.png)
 
