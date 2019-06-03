@@ -203,12 +203,12 @@ Therefore if the format of your image dataset is not one of those supported by I
 
 # **User inspection**
 
-User inspection steps of the bioimage analysis workflow are to be performed using the _G_ratio_ ImageJ Macro. By doing this, the macro will i) list the raw data images contained in the **work folder**, ii) ask the user to select the image to work with, iii) try to find the different g-ratio regions of interest (ROI) to be measured and iv) allow the user inspection and correction of those ROI. The output will be saved in the **work folder** as three diferent ROI sets per image: axon outlines, myelin inner outlines and myelin outer outlines.
+User inspection steps of the bioimage analysis workflow are to be performed using the _G_ratio Aide_ ImageJ Macro. By doing this, the macro will i) list the raw data images contained in the **work folder**, ii) ask the user to select the image to work with, iii) try to find the different g-ratio regions of interest (ROI) to be measured and iv) allow the user inspection and correction of those ROI. The output will be saved in the **work folder** as three diferent ROI sets per image: axon outlines, myelin inner outlines and myelin outer outlines.
 
 1. Start [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/) [1-3]
-2. Start the _G-ratio_ (Plugins>G-ratio>G-ratio)
+2. Start the _G-ratio Aide_ (Plugins>G-ratio>G-ratio )
 3. A dialog window is to pop-up
-4. Browse the **directory** containing the image dataset
+4. Browse the **work folder**
 5. Click on _Select_
 6. A _Field of view_ dialogue box is to pop-up
 7. Select an image to analyze in the _Process_ dropdown menu
@@ -296,13 +296,15 @@ The active image  is a Colour Composite Image with three channels: i) a blue ove
 
 # **Results table**
 
-Last step of the bioimage analysis workflow is to be performed using the _Results_table_ ImageJ Macro. By doing this, the ROI sets contained in the **work folder** (chosen by the user) will be used to generate a results table which will be saved in the **work folder** as a **csv** file.
+Last step of the bioimage analysis workflow is to be performed using the _Results_table_ ImageJ Macro. By doing this, the ROI sets contained in the **work folder** will be used to generate a results table which will be saved in the **work folder** as a **csv** file.
 
 1. Start [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/) [1-3]
-2. Drag and drop the _Results_table.ijm_ file into the ImageJ bar
-3. Run the macro
-4. Wait until the macro is done (it may take a few minutes)
-5. Find the results table in the **work folder** saved as a **csv** file
+2. Start _Results Table_ (Plugins>G-ratio>Results Table)
+3. A dialog window is to pop-up
+4. Browse the **work folder**
+5. Click on _Select_
+6. Wait until the macro is done (it may take a few minutes)
+7. Find the results table in the **work folder** saved as a **csv** file
 
 # **References**
 1. Schneider CA, Rasband WS, Eliceiri KW (2012). [NIH Image to ImageJ: 25 years of image analysis](https://www.nature.com/articles/nmeth.2089). Nat Methods. 9(7): 671-675.
