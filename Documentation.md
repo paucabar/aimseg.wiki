@@ -205,7 +205,7 @@ Therefore if the format of your image dataset is not one of those supported by I
 
 # **User inspection**
 
-User inspection steps of the bioimage analysis workflow are to be performed using the _G_ratio Aide_ ImageJ Macro. By doing this, the macro will i) list the raw data images contained in the **work folder**, ii) ask the user to select the image to work with, iii) try to find the different g-ratio regions of interest (ROI) to be measured and iv) allow the user inspection and correction of those ROI. The output will be saved in the **work folder** as three diferent ROI sets per image: axon outlines, myelin inner outlines and myelin outer outlines.
+User inspection steps of the bioimage analysis workflow are to be performed using the _G-ratio Aide_ ImageJ Macro. By doing this, the macro will i) list the raw data images contained in the **work folder**, ii) ask the user to select the image to work with, iii) try to find the different g-ratio regions of interest (ROI) to be measured and iv) allow the user inspection and correction of those ROI. The output will be saved in the **work folder** as three diferent ROI sets per image: axon outlines, myelin inner outlines and myelin outer outlines.
 
 1. Start [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/) [1-3]
 2. Start the _G-ratio Aide_ (Plugins>G-ratio>G-ratio )
