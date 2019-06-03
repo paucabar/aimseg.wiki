@@ -16,6 +16,7 @@
 8. _Close_ the _Manage update sites_ window
 9. _Apply changes_
 10. Restart ImageJ2/FIJI
+11. Check if _G-ratio_ appears now in the _Plugins_ dropdown menu (note that the plugins from the update sites are placed at the bottom of the dropdown menu)
 
 ![Snag_29e5797f](https://user-images.githubusercontent.com/39589980/58595799-27f8a500-8272-11e9-8c32-1c72b591c702.png)
 
@@ -46,10 +47,11 @@ Therefore if the format of your image dataset is not one of those supported by I
 1. Start the _Format transformation_ (Plugins>G-ratio>Format transformation)
 2. A dialog window is to pop-up
 3. Browse the **directory** containing the image dataset to be transformed
-4. Type a **postfix** (the **work folder** is to be named after the original folder adding the postfix separated by an underscore)
-5. _OK_
-6. Wait until the macro is done (it may take a few seconds)
-7. Find the **work folder** in the parent directory of the original folder
+4. Type the **extension** of the files to be transformed. Files with a different extension will be ignored
+5. Type a **postfix** (the **work folder** is to be named after the original folder adding the postfix separated by an underscore)
+6. _OK_
+7. Wait until the macro is done (it may take a few seconds)
+8. Find the **work folder** in the parent directory of the original folder
 
 # **Pixel classification (provided training)**
 **Download**
