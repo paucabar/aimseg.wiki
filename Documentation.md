@@ -276,6 +276,24 @@ Edit an ROI (subtraction):
 
 **Figure 8.** The _Freehand Line Tool_ is a good option to create ROIs of extremely thin myelinated axons that have to counted but not measured. Additionally, this ROI will likely improve the outer myelin segmentation.
 
+**Stage 2. Outer myelin outlines**
+
+The active image  is a Colour Composite Image with two channels: i) a magenta overlay of the inner myelin ROI  and ii) the raw data (original grayscale image). The _ROI Manager_ shows the suggested outer myelin outlines on the image (see Figure 6B). The macro will wait for the user's confirmation to continue the process. Before that, the user can add, delete or edit the ROI set.
+
+> Some tips to keep in mind while inspecting the ROI set at _Stage 2. Outer myelin outlines_:
+> * The outer myelin ROI set will determine which myelinated axons are measured: an axon with a inner myelin ROI set but without a outer myelin ROI will me counted but not measured
+> * Delete the ROIs of those axons that should not be measured
+> * Use the _Channels_ window [Image>Color>Channels Tool...] to switch on/off the colour overlay (Channel 2 for magenta). Do not switch off the raw data (Channel 1)
+
+**Stage 3. Axon outlines**
+
+The active image  is a Colour Composite Image with three channels: i) a blue overlay of objects classified as cytoplasmic tongue which could be recovered as axons just using the _Wand Tool_, ii) a magenta overlay of the myelin sheaths of those axons to be measured and ii) the raw data (original grayscale image). The _ROI Manager_ shows the suggested axon outlines on the image (see Figure 6C). The macro will wait for the user's confirmation to continue the process. Before that, the user can add, delete or edit the ROI set.
+
+> Some tips to keep in mind while inspecting the ROI set at _Stage 3. Axon outlines_:
+> * Sometimes a myelin sheath may have more than one suggested axon. If this happens the axon area can not be measured and instead will be saved as a not a number (NaN). Therefore make sure that no myelin sheath has more than one axon ROI
+> * The lack of an axon ROI is interpreted as the absence of the cytoplamic tongue, i.e. the axon area is equal to the inner myelin area
+> * Use the _Channels_ window [Image>Color>Channels Tool...] to switch on/off the colour overlay (Channel 1 for blue, Channel 3 for magenta). Do not switch off the raw data (Channel 1)
+
 # **Results table**
 
 Last step of the bioimage analysis workflow is to be performed using the _Results_table_ ImageJ Macro. By doing this, the ROI sets contained in the **work folder** (chosen by the user) will be used to generate a results table which will be saved in the **work folder** as a **csv** file.
