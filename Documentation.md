@@ -89,7 +89,7 @@ Therefore if the format of your image dataset is not one of those supported by I
 * Load the file corresponding to the image selected in the _Current View_ drop-down menu (green rectangle in Figure 3). Browse the files from the _labels_pixel_classification_ folder (downloaded from the [g-ratio-provided-training-](https://github.com/paucabar/g-ratio-provided-training-)
 * Repeat the process with the remaining images. For this purpose, first select a different image in the _Current View_ dropdown menu (green rectangle in Figure 3) and then import the corresponding labels as explained above.
 
-![Training 2](https://user-images.githubusercontent.com/39589980/58495350-90169080-8177-11e9-8d5d-02792d98fc9c.png)
+![Training 3](https://user-images.githubusercontent.com/39589980/58872437-4c1a1300-86c4-11e9-96ce-2c2fa34de8f3.png)
 
 **Figure 3.** Parameters of the _Training_ module of the _Pixel Classification_ workflow are to be set. The workflow classifies the pixels in three classes (see red rectangle). When performing a pixel classification workflow from scratch be aware that the classes must be sorted as follows: i) Label 1 for myelin, ii) Label 2 for axonal membrane and iii) Label 3 for cytoplasm. When working with the provided training the third class is to be added (see red rectangle) before importing the provided labels. In order to export/import labels right-click on _Labels_ (see purple rectangle). The import/export step is performed image to image. Different images from the _Input Data_ can be selected through the _Current View_ drop-down menu (see green rectangle).
 
