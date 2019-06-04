@@ -8,7 +8,7 @@
 6. Type **G-ratio** in the _Name_ column
 7. Type **http://sites.imagej.net/Paucabar/** in the _URL_ column
 
-> Please note that the _G_ratio_ ImageJ Macro **requires** the _ilastik_ and _Morphology_ plugins. If you already have the plugins installed you can skip this step. Otherwise the process will stop to indicate the missing plugins and how to install them. To prevent the macro from stopping you can add the update sites of the plugins according to the instructions below:
+> Please note that the _G-ratio_ plugin **requires** the _ilastik_ and _Morphology_ plugins. If you already have the plugins installed you can skip this step. Otherwise the process will stop to indicate the missing plugins and how to install them. To prevent the macro from stopping you can add the update sites of the plugins according to the instructions below:
 > 
 > * Check the _ilastik_ update site
 > * Check the _Morphology_ update site
