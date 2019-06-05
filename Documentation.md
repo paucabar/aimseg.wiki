@@ -5,7 +5,7 @@
 3. Click on _Manage update sites_
 4. Click on _Add update site_ (see Figure 1)
 5. A _New_ row is to be created at the bottom of the update sites list
-6. Type **G-ratio** in the _Name_ column
+6. Type **NeuroMol Lab** in the _Name_ column
 7. Type **http://sites.imagej.net/Paucabar/** in the _URL_ column
 
 > Please note that the _G-ratio_ plugin **requires** the _ilastik_ and _Morphology_ plugins. If you already have the plugins installed you can skip this step. Otherwise the process will stop to indicate the missing plugins and how to install them. To prevent the macro from stopping you can add the update sites of the plugins according to the instructions below:
