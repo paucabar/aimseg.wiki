@@ -87,6 +87,7 @@ Therefore if the format of your image dataset is not one of those supported by I
 * Click on _Add Label_ (red rectangle in Figure 3) to have three different labels
 * In the _Group Visibility_ section (purple rectangle in Figure 2) right-click on _Labels_ to select _Import..._ in the drop-down menu
 * Load the file corresponding to the image selected in the _Current View_ drop-down menu (green rectangle in Figure 3). Browse the files from the _labels_pixel_classification_ folder (downloaded from the [g-ratio-provided-training-](https://github.com/paucabar/g-ratio-provided-training-)
+* _OK_
 * Repeat the process with the remaining images. For this purpose, first select a different image in the _Current View_ dropdown menu (green rectangle in Figure 3) and then import the corresponding labels as explained above.
 
 ![Training 3](https://user-images.githubusercontent.com/39589980/58872437-4c1a1300-86c4-11e9-96ce-2c2fa34de8f3.png)
@@ -134,7 +135,7 @@ Therefore if the format of your image dataset is not one of those supported by I
 
 # **Object classification [Inputs: Raw Data, Pixel Prediction Map]**
 1. Start [Ilastik](https://www.ilastik.org/)[4]
-2. Create a new _Object Classification_ project
+2. Create a new _Object Classification [Inputs: Raw Data, Pixel Prediction Map]_ project
 3. Set the workflow modules
 
 **Input Data**
@@ -194,12 +195,11 @@ Therefore if the format of your image dataset is not one of those supported by I
 
 **Batch Processing**
 
-* Click on _Select Raw Data Files..._
-* Browse the entire image dataset
-* Click on _Open_
+* On the _Raw Data_ tab, click on _Select Raw Data Files..._
+* Choose the Raw Data images to be processed
 * Select the _Prediction Maps_ tab
-* Add the Pixel Prediction Map corresponding to each Raw Data
-* Check that the order of the Raw Data files is the same as that of the Pixel Prediction Map
+* Add the Pixel Prediction Map (probabilities) corresponding to each Raw Data
+* Check that the order of the Raw Data files is the same as that of the Pixel Prediction Map files
 * Click on _Process all files_
 * Wait until the process is done (it may take a few minutes)
 
