@@ -44,7 +44,7 @@ Ilastik supports the following image formats:
 
 Therefore if the format of your image dataset is not one of those supported by Ilastik you will have to perform this additional step with [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/). The aim here is to convert the entire image dataset into **tif** files with a bit depth of **8-bit**. In order to preserve the original data the new files are saved in a new folder (from now on the **work folder**). Please skip this step if the image format of your dataset is already one of those supported by Ilastil.
 
-1. Start the _Format transformation_ (Plugins>G-ratio>Format transformation)
+1. Start the _Format transformation_ (Plugins>NeuroMol Lab>G-ratio>Format transformation)
 2. A dialog window is to pop-up
 3. Browse the **directory** containing the image dataset to be transformed
 4. Type the **extension** of the files to be transformed. Files with a different extension will be ignored
@@ -208,7 +208,7 @@ Therefore if the format of your image dataset is not one of those supported by I
 User inspection steps of the bioimage analysis workflow are to be performed using the _G-ratio Aide_ ImageJ Macro. By doing this, the macro will i) list the raw data images contained in the **work folder**, ii) ask the user to select the image to work with, iii) try to find the different g-ratio regions of interest (ROI) to be measured and iv) allow the user inspection and correction of those ROI. The output will be saved in the **work folder** as three diferent ROI sets per image: axon outlines, myelin inner outlines and myelin outer outlines.
 
 1. Start [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/) [1-3]
-2. Start the _G-ratio Aide_ (Plugins>G-ratio>G-ratio )
+2. Start the _G-ratio Aide_ (Plugins>NeuroMol Lab>G-ratio>G-ratio )
 3. A dialog window is to pop-up
 4. Browse the **work folder**
 5. Click on _Select_
@@ -301,7 +301,7 @@ The active image  is a Colour Composite Image with three channels: i) a blue ove
 Last step of the bioimage analysis workflow is to be performed using the _Results_table_ ImageJ Macro. By doing this, the ROI sets contained in the **work folder** will be used to generate a results table which will be saved in the **work folder** as a **csv** file.
 
 1. Start [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/) [1-3]
-2. Start _Results Table_ (Plugins>G-ratio>Results Table)
+2. Start _Results Table_ (Plugins>NeuroMol Lab>G-ratio>Results Table)
 3. A dialog window is to pop-up
 4. Browse the **work folder**
 5. Click on _Select_
