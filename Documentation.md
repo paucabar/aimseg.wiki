@@ -292,7 +292,7 @@ The active image  is a Colour Composite Image with two channels: i) a magenta ov
 The active image  is a Colour Composite Image with three channels: i) a blue overlay of objects classified as cytoplasmic tongue which could be recovered as axons just using the _Wand Tool_, ii) a magenta overlay of the myelin sheaths of those axons to be measured and ii) the raw data (original grayscale image). The _ROI Manager_ shows the suggested axon outlines on the image (see Figure 6C). The macro will wait for the user's confirmation to continue the process. Before that, the user can add, delete or edit the ROI set.
 
 > Some tips to keep in mind while inspecting the ROI set at _Stage 3. Axon outlines_:
-> * Sometimes a myelin sheath may have more than one suggested axon. If this happens the axon area can not be measured and instead will be saved as a not a number (NaN). Therefore make sure that no myelin sheath has more than one axon ROI
+> * Sometimes a myelin sheath may have more than one suggested axon. If this happens the largest ROI will be considered as the actual axon area
 > * The lack of an axon ROI is interpreted as the absence of the cytoplamic tongue, i.e. the axon area is equal to the inner myelin area
 > * Use the _Channels_ window [Image>Color>Channels Tool...] to switch on/off the colour overlay (Channel 1 for blue, Channel 3 for magenta). Do not switch off the raw data (Channel 1)
 
