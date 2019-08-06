@@ -23,9 +23,8 @@
 **Figure 1.** _Manage update sites_ window. An update site is a web space used by the _ImageJ Updater_ which enables users to share their macros, scripts and plugins. By adding an update site the macros, scripts and plugins maintained there will be installed and updated just like core ImageJ plugins.
 
 # **Format transformation (optional)**
-**Supported File Formats**
 
-Ilastik supports a series of file formats. Check the **supported file formats** [here](https://www.ilastik.org/documentation/basics/dataselection.html).
+Ilastik supports a series of file formats. Check the [Supported File Formats](https://www.ilastik.org/documentation/basics/dataselection.html)
 
 Therefore if the format of your image dataset is not one of those supported by Ilastik you will have to perform this additional step with [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/). The aim here is to convert the entire image dataset into **tif** files with a bit depth of **8-bit**. In order to preserve the original data the new files are saved in a new folder (from now on the **work folder**). Please skip this step if the image format of your dataset is already one of those supported by Ilastil.
 
