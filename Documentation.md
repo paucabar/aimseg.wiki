@@ -16,7 +16,7 @@
 8. _Close_ the _Manage update sites_ window
 9. _Apply changes_
 10. Restart ImageJ2/FIJI
-11. Check if _G-ratio_ appears now in the _Plugins_ dropdown menu (note that the plugins from the update sites are placed at the bottom of the dropdown menu)
+11. Check if _NeuroMol Lab_ appears now in the _Plugins_ dropdown menu (note that the plugins from the update sites are placed at the bottom of the dropdown menu)
 
 ![Snag_29e5797f](https://user-images.githubusercontent.com/39589980/58595799-27f8a500-8272-11e9-8c32-1c72b591c702.png)
 
@@ -25,22 +25,7 @@
 # **Format transformation (optional)**
 **Supported File Formats**
 
-Ilastik supports the following image formats:
-* Hierarchical Data Format 5 (h5, hdf5, ilp)
-* Microsoft Windows bitmap image file (bmp)
-* OpenEXR high dynamic range image format (exr)
-* CompuServe graphics interchange format; 8-bit color (gif)
-* Joint Photographic Experts Group JFIF format; compressed 24-bit color (jpeg or jpg)
-* Tagged Image File Format (tif or tiff)
-* SUN Rasterfile (ras)
-* Portable Network Graphic (png)
-* Portable bitmap format (black and white) (pbm)
-* Portable graymap format (gray scale) (pgm)
-* Portable pixmap format (color) (ppm)
-* Portable anymap (pnm)
-* Radiance RGBE high dynamic range image format (hdr)
-* Khoros Visualization image file (xv)
-* NumPy binary array files (npy)
+Ilastik supports a series of file formats. Check the **supported file formats** [here](https://www.ilastik.org/documentation/basics/dataselection.html).
 
 Therefore if the format of your image dataset is not one of those supported by Ilastik you will have to perform this additional step with [ImageJ2](https://imagej.nih.gov/ij/?)/[FIJI](https://fiji.sc/). The aim here is to convert the entire image dataset into **tif** files with a bit depth of **8-bit**. In order to preserve the original data the new files are saved in a new folder (from now on the **work folder**). Please skip this step if the image format of your dataset is already one of those supported by Ilastil.
 
